@@ -1,0 +1,31 @@
+export type Category = { id: number; name: string; image: string | null; sort: number };
+export type Spec = { label: string; value: string };
+export type Product = {
+  id: number;
+  name: string;
+  description: string;
+  price: number;
+  oldPrice: number | null;
+  specs: Spec[];
+  images: string[];
+  categoryId: number | null;
+  categoryName: string | null;
+  featured: boolean;
+};
+export type Settings = {
+  heroImage: string;
+  storeImage: string;
+  aboutTitle: string;
+  aboutBody: string;
+  aboutImage: string;
+  phone: string;
+  whatsapp: string;
+  address: string;
+  mapUrl: string;
+  hours: string;
+  instagram: string;
+  facebook: string;
+  tiktok: string;
+};
+export type Message = { id: number; name: string; phone: string; body: string; createdAt: string; read: boolean };
+export type ActionResult = { ok: boolean; message: string } | null;
