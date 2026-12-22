@@ -25,9 +25,9 @@ export default async function Home() {
 
   return (
     <>
-      <section className="relative overflow-hidden bg-black text-white lg:h-[min(calc(100dvh-72px),780px)]">
-        <div className="relative z-10 wrap flex h-full items-center pt-12 pb-4 lg:py-0">
-          <div className="lg:ms-0 lg:w-[46%] lg:pt-40">
+      <section className="relative overflow-hidden bg-black text-white xl:h-[min(calc(100dvh-72px),780px)]">
+        <div className="relative z-10 wrap flex h-full items-center pt-12 pb-4 xl:py-0">
+          <div className="xl:ms-0 xl:w-[46%] xl:pt-40">
             <h1 className="text-[clamp(2.9rem,6.4vw,5.6rem)] leading-[1.12]">ابدأ رحلتك نحو القوة</h1>
             <p className="mt-5 max-w-md text-lg text-smoke md:text-xl">أجهزة رياضية ومستلزمات لياقة للمنزل والنادي، تختارها من هنا وتطلبها عبر واتساب.</p>
             <Link href="/products" className="btn mt-8 min-h-[60px] bg-neon px-10 text-xl text-black hover:bg-white">
@@ -35,9 +35,9 @@ export default async function Home() {
             </Link>
           </div>
         </div>
-        <div className="relative aspect-[5/4] lg:absolute lg:inset-0 lg:aspect-auto">
-          <Image src={s.heroImage} alt="أجهزة وأوزان رياضية من لاين جم" fill priority sizes="(min-width:1024px) 100vw, 160vw" className="object-cover object-left" />
-          <div className="absolute inset-0 hidden bg-linear-to-l from-black/75 via-black/20 via-45% to-transparent to-60% lg:block" />
+        <div className="relative aspect-[5/4] sm:aspect-[2/1] xl:absolute xl:inset-0 xl:aspect-auto">
+          <Image src={s.heroImage} alt="أجهزة وأوزان رياضية من لاين جم" fill priority sizes="(min-width:640px) 100vw, 160vw" className="object-cover object-left" />
+          <div className="absolute inset-0 hidden bg-linear-to-l from-black/75 via-black/20 via-45% to-transparent to-60% xl:block" />
         </div>
       </section>
 
